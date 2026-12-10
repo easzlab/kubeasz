@@ -105,4 +105,4 @@ spec:
 
 ## 参考
 
-- [Add a TLS Certificate to the Ingress](https://docs.traefik.io/user-guide/kubernetes/#add-a-tls-certificate-to-the-ingress)
+- [Add a TLS Certificate to the Ingress](https://doc.traefik.io/traefik/v1.7/user-guide/kubernetes/#add-a-tls-certificate-to-the-ingress)
